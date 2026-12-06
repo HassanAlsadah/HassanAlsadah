@@ -91,7 +91,7 @@ Each project follows the same format: **Problem → What I did → Outcome**.
 <p>
   <img src="https://img.shields.io/badge/Product-case%20study-6a4cf0?style=flat-square" alt="Product case study" />
   <a href="assets/saudia-case-study.pdf"><img src="https://img.shields.io/badge/Slides-PDF-d63c6f?style=flat-square" alt="Slides (PDF)" /></a>
-  <img src="https://img.shields.io/badge/SOAR26-Demand%20%26%20Product%20Management-f2a93b?style=flat-square" alt="SOAR26, Demand and Product Management" />
+  <img src="https://img.shields.io/badge/Demand%20%26%20Product%20Management-f2a93b?style=flat-square" alt="Demand and Product Management" />
 </p>
 
 - **Problem:** Alfursan members with many miles struggle to find reward flights that fit their plans, which erodes their confidence that miles turn into real travel.
