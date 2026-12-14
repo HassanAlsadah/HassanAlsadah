@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/hassan-alsadah21/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hassan.alsadah21@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-  <a href="https://dreamplish.vercel.app"><img src="https://img.shields.io/badge/Dreamplish-Live-6a4cf0?style=for-the-badge" alt="Dreamplish live" /></a>
+  <a href="https://dreamplish.com"><img src="https://img.shields.io/badge/Dreamplish-Live-6a4cf0?style=for-the-badge" alt="Dreamplish live" /></a>
 </p>
 
 <p align="center"><b>Open to Product Owner / Product Manager and Software / Cloud Engineering roles · Saudi Arabia</b></p>
