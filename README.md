@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/HassanAlsadah">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=21&duration=3200&pause=900&color=8B6CF6&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+Cloud+Computing;PSPO+I+%C2%B7+CAPM;Translating+user+needs+into+products;Building+Dreamplish%3A+from+the+dream+to+the+offer" alt="Software Engineer, Cloud Computing. PSPO I, CAPM. Translating user needs into products. Building Dreamplish." />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=21&duration=3200&pause=900&color=8B6CF6&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+Cloud+Computing;PSPO+I+%C2%B7+CAPM;Translating+user+needs+into+products;Designing+AI+voice+agents;Building+Dreamplish%3A+from+the+dream+to+the+offer" alt="Software Engineer, Cloud Computing. PSPO I, CAPM. Translating user needs into products. Designing AI voice agents. Building Dreamplish." />
   </a>
 </p>
 
@@ -14,7 +14,7 @@
   <a href="https://dreamplish.vercel.app"><img src="https://img.shields.io/badge/Dreamplish-Live-6a4cf0?style=for-the-badge" alt="Dreamplish live" /></a>
 </p>
 
-<p align="center"><b>Open to Product Manager and Product Owner roles · Saudi Arabia</b></p>
+<p align="center"><b>Open to Product Owner / Product Manager and Software / Cloud Engineering roles · Saudi Arabia</b></p>
 
 ---
 
@@ -82,7 +82,26 @@ Each project follows the same format: **Problem → What I did → Outcome**.
 
 <br/>
 
-#### 2. When miles meet demand: improving Saudia's Alfursan mile redemption
+#### 2. Musaed: AI voice agent for clinic appointments (concept design)
+
+<a href="https://tinyurl.com/flowdaigram">
+  <img src="assets/musaed-call-flow.png" alt="Musaed call flow overview: ask mobile number, identify or add the patient, then book, cancel or update" width="100%" />
+</a>
+
+<p>
+  <img src="https://img.shields.io/badge/AI-voice%20agent%20design-6a4cf0?style=flat-square" alt="AI voice agent design" />
+  <a href="https://tinyurl.com/flowdaigram"><img src="https://img.shields.io/badge/Call%20flow-draw.io-d63c6f?style=flat-square" alt="Call flow diagram (draw.io)" /></a>
+  <img src="https://img.shields.io/badge/Prompt%20engineering-few--shot-f2a93b?style=flat-square" alt="Prompt engineering, few-shot" />
+  <img src="https://img.shields.io/badge/Arabic-Saudi%20dialect-555555?style=flat-square" alt="Arabic, Saudi dialect" />
+</p>
+
+- **Problem:** patients call clinics to book, cancel or change appointments, and every call can branch: a new patient, several patients on one mobile number, a choice that isn't available, or a patient who changes their mind before confirming. A voice agent has to handle all of these naturally and never update the booking system by mistake.
+- **What I did:** mapped the full call flow (overview, book, cancel, update, plus one full diagram) with every decision and outcome. Wrote the agent's prompt in Arabic, in white Saudi dialect: its identity, what it can and can't do, a fixed reply for out-of-scope requests, and style rules such as one question at a time and short answers. Used few-shot prompting, with 5 sample calls covering booking, a new patient, a cancellation, a change the patient backs out of, and an out-of-scope request.
+- **Outcome:** a ready-to-build spec for "Musaed" (Arabic for "helper"), an agent that identifies the patient by mobile number first, updates the booking system only after the patient confirms, and lets the patient cancel a change without touching their booking.
+
+<br/>
+
+#### 3. When miles meet demand: improving Saudia's Alfursan mile redemption
 
 <a href="assets/saudia-case-study.pdf">
   <img src="assets/saudia-cover.png" alt="When Miles Meet Demand: Improving the Mile Redemption Experience" width="100%" />
@@ -100,7 +119,7 @@ Each project follows the same format: **Problem → What I did → Outcome**.
 
 <br/>
 
-#### 3. Circless: real-time smart parking (senior design project)
+#### 4. Circless: real-time smart parking (senior design project)
 
 <table>
   <tr>
@@ -135,6 +154,9 @@ Each project follows the same format: **Problem → What I did → Outcome**.
 
 Plus: SQL · RESTful APIs · Software architecture 
 
+**Product**
+Discovery · Competitor analysis · PRDs · MoSCoW and RICE prioritization · Roadmaps and metrics · Stakeholder and journey mapping · Workflow and logic mapping · Prompt engineering for AI agents
+
 **Soft skills**
 Problem-solving and analytical thinking · Stakeholder communication · Cross-functional collaboration · Adaptability and continuous learning
 
@@ -144,7 +166,7 @@ Problem-solving and analytical thinking · Stakeholder communication · Cross-fu
 
 | | |
 |---|---|
-| **B.Sc. Software Engineering** | King Fahd University of Petroleum and Minerals (KFUPM), 2021–2026 · Concentration in Cloud Computing |
+| **B.Sc. Software Engineering** | King Fahd University of Petroleum and Minerals (KFUPM), 2021–2026 · GPA 3.44 / 4.00 · Concentration in Cloud Computing |
 | **PSPO I** | Professional Scrum Product Owner, Scrum.org, 2026 |
 | **CAPM** | Certified Associate in Project Management, PMI, 2025 |
 | **Digital Product Management Training** | Olo Academy, 40 hours, 2025 |
